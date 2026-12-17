@@ -1,0 +1,1 @@
+//! Kurova · places · domain · place.

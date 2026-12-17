@@ -1,0 +1,12 @@
+[package]
+name = "kurova-places-api"
+version.workspace = true
+edition.workspace = true
+publish = false
+
+[lints]
+workspace = true
+
+[[bin]]
+name = "kurova-places-api"
+path = "main.rs"
