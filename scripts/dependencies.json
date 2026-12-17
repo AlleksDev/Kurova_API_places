@@ -1,0 +1,15 @@
+{
+  "kurova-places-domain": [],
+  "kurova-places-application": [
+    "kurova-places-domain"
+  ],
+  "kurova-places-infrastructure": [
+    "kurova-places-domain",
+    "kurova-places-application"
+  ],
+  "kurova-places-api": [
+    "kurova-places-domain",
+    "kurova-places-application",
+    "kurova-places-infrastructure"
+  ]
+}
